@@ -1,0 +1,43 @@
+﻿language,fragment_route,page_type
+ar,#/ar/,main
+ar,#/ar/services,main
+ar,#/ar/approach,main
+ar,#/ar/success,main
+ar,#/ar/about,main
+ar,#/ar/contact,main
+ar,#/ar/services/strategy,service
+ar,#/ar/services/enterprise,service
+ar,#/ar/services/governance,service
+ar,#/ar/services/development,service
+ar,#/ar/success/taajeer-finance,client experience
+ar,#/ar/success/scrubs-valley,client experience
+ar,#/ar/success/saico,client experience
+ar,#/ar/success/taajeer-auto-ops,client experience
+ar,#/ar/success/taajeer-auto-cx,client experience
+ar,#/ar/success/romansiah,client experience
+ar,#/ar/success/aloula-poultry,client experience
+ar,#/ar/success/asool-poultry,client experience
+ar,#/ar/success/boursat-riyadh,client experience
+ar,#/ar/success/smartpoultry,developed platform
+ar,#/ar/success/tuwayq,developed platform
+en,#/en/,main
+en,#/en/services,main
+en,#/en/approach,main
+en,#/en/success,main
+en,#/en/about,main
+en,#/en/contact,main
+en,#/en/services/strategy,service
+en,#/en/services/enterprise,service
+en,#/en/services/governance,service
+en,#/en/services/development,service
+en,#/en/success/taajeer-finance,client experience
+en,#/en/success/scrubs-valley,client experience
+en,#/en/success/saico,client experience
+en,#/en/success/taajeer-auto-ops,client experience
+en,#/en/success/taajeer-auto-cx,client experience
+en,#/en/success/romansiah,client experience
+en,#/en/success/aloula-poultry,client experience
+en,#/en/success/asool-poultry,client experience
+en,#/en/success/boursat-riyadh,client experience
+en,#/en/success/smartpoultry,developed platform
+en,#/en/success/tuwayq,developed platform
